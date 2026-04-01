@@ -1,0 +1,29 @@
+body{
+    font-family: fantasy;
+    text-align: center;
+    background-color:rgb(224, 171, 237) ;
+    margin-top: 60px;
+}
+h1{
+    color: rgb(19, 27, 194);
+        
+}
+input{
+    padding: 10px;
+    font-size: medium;
+    margin: 12px;
+        border-radius: 10px;
+
+}
+
+button{
+    padding: 10px;
+    font-size: 15px;
+    justify-content: center;
+    cursor: pointer;
+}
+/* message{
+    margin-top: 25px;
+    font-size: 15px;
+    color: rgb(138, 102, 55);
+} */
